@@ -1,4 +1,4 @@
-# DD Costruzioni Srls — sito one-page
+# DD Costruzioni Srls: sito web
 
 Sito web statico (HTML/CSS/JS) per l'azienda edile "DD Costruzioni Srls".
 Questa è la base: struttura, sezioni e stile sono pronti, alcuni contenuti
@@ -14,10 +14,31 @@ dd-costruzioni/
 └── assets/         → logo, favicon e foto dei lavori
 ```
 
+## SEO: come è organizzato
+
+Il sito resta HTML statico. Le pagine interne sono generate, la homepage si modifica a mano.
+
+| File | A cosa serve |
+|---|---|
+| `tools/dati.mjs` | Dati aziendali: footer, dati strutturati, llms.txt |
+| `tools/contenuti.mjs` | Testi di servizi, cantieri e FAQ |
+| `tools/zone.mjs` | Testi delle pagine di zona |
+| `tools/_headers.base` | Parte fissa di `_headers`, che è generato |
+| `tools/immagini-social.py` | Anteprime social 1200x630 in `assets/og/` |
+| `tools/build.mjs` | Genera le pagine, `sitemap.xml`, `llms.txt`, le versioni `.md` per gli assistenti AI e i blocchi tra segnaposto in `index.html` |
+| `tools/controlla.mjs` | Link, immagini, title, dati strutturati |
+| `tools/indexnow.mjs` | Avvisa Bing dopo la pubblicazione |
+| `docs/` | Scheda Google, Search Console, dati mancanti (non pubblicati sul sito) |
+
+```bash
+node tools/build.mjs && node tools/controlla.mjs
+```
+
+Le pagine generate (`*/index.html`, `404.html`) vanno committate: Netlify pubblica la cartella così com'è.
+
 ## Come vederlo
 
-Apri `index.html` direttamente nel browser, oppure avvia un mini server
-locale dalla cartella del progetto:
+Avvia un mini server locale (aprire il file direttamente non basta, i link partono da `/`) dalla cartella del progetto:
 
 ```bash
 cd "dd-costruzioni"
@@ -32,39 +53,14 @@ e poi vai su `http://localhost:8000`.
   (foto vera in `assets/founder.jpg`), ma è ancora una bozza — è segnalato
   con un commento HTML in `index.html` vicino alla sezione `#chi-siamo`.
   Da rivedere/sostituire quando arriva il testo definitivo.
-- **Contatti**: il numero WhatsApp reale (`+39 389 883 9109`) è già
-  impostato (compare 4 volte: hero, banner CTA, sezione contatti, footer).
-  L'email (`info@ddcostruzioni.it`) è ancora segnaposto — da sostituire
-  con quella reale.
-- **Zona di lavoro**: nella sezione Contatti c'è scritto "Toscana e zone
-  limitrofe" — sostituiscilo con la zona/provincia esatta se serve più
-  precisione.
-- **Form contatti**: il modulo è collegato a
-  [Web3Forms](https://web3forms.com) (gratuito, senza backend da gestire),
-  ma con una access key segnaposto (`INSERISCI-ACCESS-KEY-WEB3FORMS` in
-  `index.html`). Per attivarlo: vai su web3forms.com, crea una access key
-  con l'email reale di DD Costruzioni e incollala al posto del segnaposto.
-  Aggiorna anche il campo `redirect` con il dominio reale quando lo registri.
-- **Dominio**: il campo `redirect` del form usa `ddcostruzioni.it` come
-  esempio — aggiorna con il dominio reale.
-- **Portfolio**: nella sezione "Lavori" (`#lavori`) ci sono 4 progetti con
-  foto reali fornite dal cliente (facciata restaurata, muro di cinta
-  prima/intonaco/finito, terrazzo panoramico, terrazzo vista mare). Quando
-  arrivano nuovi lavori, si possono aggiungere altre card seguendo la
-  stessa struttura (`.work-card` con uno o più `.work-photo`).
-- **Recensioni**: non ancora presenti sul sito — da aggiungere quando ci
-  saranno le prime recensioni reali (es. Google Business Profile).
-- **Logo**: in header e footer viene usato `assets/logo-transparent.png`
-  (sfondo bianco rimosso via script, non è l'originale del cliente). Il
-  file `assets/logo.jpg` (con sfondo bianco) resta solo come sorgente/
-  backup, non è più referenziato nell'HTML.
+- **Modulo, dati mancanti e testi da confermare**: vedi `docs/3-dati-mancanti-e-crescita.md`.
 - **Footer "Powered by SitiPerTutti"**: in fondo al sito c'è il blocco
   standard con il credito e il bottone "Contattaci" verso
   `sitipertutti.eu/#contatti`, come sugli altri siti clienti.
 
 ## Note tecniche
 
-- Font: Archivo (titoli) e Inter (testo), da Google Fonts.
+- Font: Archivo (titoli) e Inter (testo), ospitati in `assets/fonts/`.
 - Colori presi campionando il logo: blu navy (`#1c2540`), tortora
   (`#8f877c`) e un accento terracotta (`#c1602f`) ispirato ai mattoni e
   agli intonaci nelle foto dei lavori.

@@ -1,0 +1,6 @@
+/servizi            /#servizi   301
+/faq                /domande-frequenti/   301
+/contatti           /#contatti  301
+/tools/*            /404.html   404!
+/docs/*             /404.html   404!
+/README.md          /404.html   404!

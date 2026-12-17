@@ -1,0 +1,49 @@
+/* Pagine interne (servizi, lavori, zone, FAQ). Usa solo le variabili e i
+   componenti di style.css: nessuna regola qui tocca la homepage. */
+.page-hero { padding: 140px 0 64px; }
+.page-hero .hero-lead { max-width: 720px; }
+.page-hero .hero-actions { margin-bottom: 0; }
+.page-hero h1 { max-width: 820px; }
+
+.breadcrumb { font-size: 0.85rem; color: rgba(255,255,255,0.75); margin-bottom: 1.4rem; }
+.breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 10px; }
+.breadcrumb li + li::before { content: "/"; margin-right: 10px; opacity: 0.5; }
+.breadcrumb a:hover { color: var(--white); text-decoration: underline; }
+
+.prose { max-width: 780px; }
+.prose > h2, .faq-group > h2 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); margin: 2.6rem 0 0.8rem; scroll-margin-top: 100px; }
+.prose > h2:first-child, .faq-group:first-child > h2 { margin-top: 0; }
+.prose p { margin-bottom: 1rem; }
+.prose ul, .prose ol { margin: 0 0 1.2rem; padding-left: 1.3rem; }
+.prose ul { list-style: disc; }
+.prose li { margin-bottom: 0.55rem; }
+.prose li::marker { color: var(--terracotta); font-weight: 700; }
+.prose a, .faq a, .link-list a { color: var(--terracotta-600); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.updated { color: var(--ink-soft); font-size: 0.85rem; margin-top: 2rem; }
+
+.table-wrap { overflow-x: auto; margin: 1.2rem 0 1.6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--white); }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 520px; }
+.table-wrap th, .table-wrap td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+.table-wrap th { background: var(--taupe-light); color: var(--navy-900); font-size: 0.85rem; }
+.table-wrap tbody tr:last-child td { border-bottom: none; }
+.table-wrap td:first-child { font-weight: 600; color: var(--navy-800); }
+
+.faq { max-width: 780px; }
+.faq details { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 12px; }
+.faq summary { cursor: pointer; padding: 16px 20px; font-weight: 600; color: var(--navy-900); }
+.faq summary:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 2px; border-radius: var(--radius-sm); }
+.faq details p { padding: 0 20px 18px; color: var(--ink-soft); }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 2.4rem; }
+.facts div { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 14px 18px; }
+.facts dt { font-size: 0.8rem; color: var(--ink-soft); font-weight: 600; }
+.facts dd { font-weight: 600; color: var(--navy-900); }
+
+.gallery { margin-bottom: 2.6rem; }
+.gallery .work-photo { border-radius: var(--radius-sm); }
+.gallery .work-photos { gap: 12px; }
+.gallery .work-photos-1 { max-width: 520px; }
+
+.link-list { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.section-tight { padding: 72px 0; }
+@media (max-width: 720px) { .page-hero { padding: 116px 0 52px; } .page-hero h1 { font-size: 1.85rem; } }

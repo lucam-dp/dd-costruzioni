@@ -141,7 +141,18 @@ document.addEventListener('DOMContentLoaded', () => {
   // indietro tramite il campo "redirect"): niente fetch/CORS da gestire.
   const contactForm = document.getElementById('contact-form');
   if (contactForm) {
-    contactForm.addEventListener('submit', () => {
+    contactForm.addEventListener('submit', (e) => {
+      // Finché non c'è una access key Web3Forms valida il modulo prepara un
+      // messaggio WhatsApp: prima le richieste non arrivavano a nessuno.
+      const key = contactForm.elements.access_key.value;
+      if (!/^[0-9a-f-]{36}$/i.test(key)) {
+        e.preventDefault();
+        const campi = ['Nome', 'Telefono', 'Email', 'Tipo di lavoro', 'Messaggio'];
+        const righe = campi.map(c => `${c}: ${contactForm.elements[c].value.trim()}`);
+        const testo = ['Buongiorno, vorrei un preventivo.', ...righe].join('\n');
+        window.location.href = `https://wa.me/393898839109?text=${encodeURIComponent(testo)}`;
+        return;
+      }
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       submitBtn.disabled = true;
       submitBtn.textContent = 'Invio in corso...';

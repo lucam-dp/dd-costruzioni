@@ -1,0 +1,6 @@
+# Tutti i motori di ricerca e gli assistenti AI (OAI-SearchBot, GPTBot,
+# ClaudeBot, PerplexityBot, Google-Extended...) possono leggere il sito.
+User-agent: *
+Allow: /
+
+Sitemap: https://ddcostruzionisrls.it/sitemap.xml

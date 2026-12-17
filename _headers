@@ -1,0 +1,79 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/img/*
+  Cache-Control: public, max-age=2592000
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/>; rel="canonical"
+/ristrutturazioni-carrara.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/ristrutturazioni-carrara/>; rel="canonical"
+/rifacimento-facciate-carrara.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/rifacimento-facciate-carrara/>; rel="canonical"
+/terrazzi-impermeabilizzazioni-carrara.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/terrazzi-impermeabilizzazioni-carrara/>; rel="canonical"
+/intonaci-tinteggiature-carrara.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/intonaci-tinteggiature-carrara/>; rel="canonical"
+/opere-murarie-carrara.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/opere-murarie-carrara/>; rel="canonical"
+/lavori.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/lavori/>; rel="canonical"
+/lavori/rifacimento-facciata-casa-in-pietra.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/lavori/rifacimento-facciata-casa-in-pietra/>; rel="canonical"
+/lavori/intonaco-tinteggiatura-muro-esterno.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/lavori/intonaco-tinteggiatura-muro-esterno/>; rel="canonical"
+/lavori/pavimento-terrazzo-gres.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/lavori/pavimento-terrazzo-gres/>; rel="canonical"
+/lavori/terrazzo-canalina-di-scolo.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/lavori/terrazzo-canalina-di-scolo/>; rel="canonical"
+/zone.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/zone/>; rel="canonical"
+/zone/massa-montignoso.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/zone/massa-montignoso/>; rel="canonical"
+/zone/versilia.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/zone/versilia/>; rel="canonical"
+/zone/sarzana-luni-castelnuovo-magra.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/zone/sarzana-luni-castelnuovo-magra/>; rel="canonical"
+/zone/la-spezia.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/zone/la-spezia/>; rel="canonical"
+/zone/pisa.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/zone/pisa/>; rel="canonical"
+/domande-frequenti.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://ddcostruzionisrls.it/domande-frequenti/>; rel="canonical"
